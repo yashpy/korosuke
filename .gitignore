@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+dist/
+.DS_Store
+credentials*.json
+token*.json
+contacts.json
+phones.json
+*.local.*

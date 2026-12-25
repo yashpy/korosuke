@@ -1,0 +1,4 @@
+#!/bin/zsh
+# Run Korosuke from anywhere: ./korosuke-run --setup, or via the `korosuke` alias.
+DIR="${0:A:h}"
+cd "$DIR" && exec "$DIR/.venv/bin/python" -m korosuke "$@"
